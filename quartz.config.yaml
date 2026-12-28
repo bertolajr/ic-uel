@@ -3,7 +3,7 @@
 extends: default
 
 configuration:
-  pageTitle: "IC — Cosmologia Computacional"
+  pageTitle: "Iniciação Científica"
   locale: "pt-BR"
   baseUrl: "bertolajr.github.io/ic-uel"
   ignorePatterns:
