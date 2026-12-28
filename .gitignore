@@ -1,0 +1,48 @@
+# === Build e compilação C/C++ e CMake (source/ e subpastas) ===
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+*.o
+*.obj
+*.out
+*.exe
+*.so
+*.a
+*.dll
+*.lib
+*.dylib
+*.pdb
+
+# === Python ===
+__pycache__/
+.venv/
+venv/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# === Obsidian (estado local do workspace e cache, na raiz ou em content/) ===
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache
+
+# === Quartz (caso faça builds locais no futuro) ===
+public/
+.quartz-cache/
+
+# === Sistema operacional e IDEs ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/

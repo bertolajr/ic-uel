@@ -1,0 +1,14 @@
+# Herda toda a configuração e plugins padrão do Quartz v5,
+# incluindo suporte a Markdown estilo Obsidian e LaTeX (KaTeX via @quartz-community/latex).
+extends: default
+
+configuration:
+  pageTitle: "IC — Cosmologia Computacional"
+  locale: "pt-BR"
+  # Opcional: descomente e ajuste se quiser URLs absolutas (RSS, sitemap, OpenGraph)
+  # baseUrl: "<seu-usuario>.github.io/ic-uel"
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - "**/.gitkeep"
