@@ -26,7 +26,7 @@ O site é gerado automaticamente pelo GitHub Actions usando [`quartz-community/a
 Após ativar o GitHub Pages com **Source: GitHub Actions** nas configurações do repositório, o site ficará disponível em:
 
 ```text
-https://<seu-usuario>.github.io/<nome-do-repositorio>/
+https://bertolajr.github.io/ic-uel/
 ```
 
 ## Uso local

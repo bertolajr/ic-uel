@@ -6,7 +6,7 @@ configuration:
   pageTitle: "IC — Cosmologia Computacional"
   locale: "pt-BR"
   # Opcional: descomente e ajuste se quiser URLs absolutas (RSS, sitemap, OpenGraph)
-  # baseUrl: "<seu-usuario>.github.io/ic-uel"
+  # baseUrl: "bertolajr.github.io/ic-uel"
   ignorePatterns:
     - private
     - templates
