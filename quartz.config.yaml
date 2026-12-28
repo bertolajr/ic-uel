@@ -5,10 +5,27 @@ extends: default
 configuration:
   pageTitle: "IC — Cosmologia Computacional"
   locale: "pt-BR"
-  # Opcional: descomente e ajuste se quiser URLs absolutas (RSS, sitemap, OpenGraph)
-  # baseUrl: "bertolajr.github.io/ic-uel"
+  baseUrl: "bertolajr.github.io/ic-uel"
   ignorePatterns:
     - private
     - templates
     - .obsidian
     - "**/.gitkeep"
+
+plugins:
+  # Remove a Visão de gráfico da barra lateral direita
+  - source: "@quartz-community/graph"
+    enabled: false
+
+  # Adiciona a seção de Arquivos recentes na barra lateral direita
+  - source: "@quartz-community/recent-notes"
+    enabled: true
+    options:
+      title: "Arquivos recentes"
+      limit: 5
+      showTags: true
+      hideTagPages: true
+      hideFolderPages: true
+    layout:
+      position: right
+      priority: 20
