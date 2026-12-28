@@ -3,7 +3,7 @@
 extends: default
 
 configuration:
-  pageTitle: "Iniciação Científica"
+  pageTitle: "Iniciação Científica — UEL"
   locale: "pt-BR"
   baseUrl: "bertolajr.github.io/ic-uel"
   ignorePatterns:
