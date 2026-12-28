@@ -10,11 +10,11 @@ Já os algoritmos estão localizados no diretório `source/` e não estão hospe
 
 # Referências que serão utilizadas
 
-- Numerical Recipes in C (2ed) - Press & Teukolsky
-- Numerical Analysis (9ed) - Burden & Faires
-- Modern Cosmology (2ed) - Scott Dodelson
-- Introduction to Probability (2ed) - Bertsekas & Tsitsiklis
-- Data Analysis: A Bayesian Tutorial (2ed) - Sivia
-- Statistical Methods in Experimental Physics (2ed) - James
-- Monte Carlo Simulation in Statistical Physics: An Introduction (5ed) - Binder & Heermann
-- An Introduction to Manifolds - Loring W. Tu
+- Numerical Recipes in C, 2ed - *Press* & *Teukolsky*
+- Numerical Analysis, 9ed - *Burden* & *Faires*
+- Modern Cosmology, 2ed - *Scott Dodelson*
+- Introduction to Probability, 2ed - *Bertsekas* & *Tsitsiklis*
+- Data Analysis: A Bayesian Tutorial, 2ed - *Sivia*
+- Statistical Methods in Experimental Physics, 2ed - *James*
+- Monte Carlo Simulation in Statistical Physics: An Introduction, 5ed - *Binder* & *Heermann*
+- An Introduction to Manifolds - *Loring W. Tu*

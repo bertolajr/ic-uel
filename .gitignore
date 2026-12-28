@@ -29,9 +29,7 @@ venv/
 .ipynb_checkpoints/
 
 # === Obsidian (estado local do workspace e cache, na raiz ou em content/) ===
-**/.obsidian/workspace.json
-**/.obsidian/workspace-mobile.json
-**/.obsidian/cache
+content/.obsidian/
 
 # === Quartz (caso faça builds locais no futuro) ===
 public/
